@@ -1,0 +1,2 @@
+# Livescribe-AI
+LiveScribe AI: Real-time, event-driven Node.js backend for high-volume audio transcription (Socket.io) and post-meeting analysis using Generative AI (LLM &amp; STT APIs via BullMQ/Redis Queue).
